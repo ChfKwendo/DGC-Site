@@ -1,6 +1,11 @@
+# =========================
+# DGC Website - Git Ignore
+# =========================
+
 # OS junk
 Thumbs.db
 .DS_Store
+desktop.ini
 
 # Logs
 *.log
@@ -11,3 +16,33 @@ node_modules/
 # Build output
 dist/
 build/
+
+# VS Code settings
+.vscode/
+.history/
+
+# Environment / config
+.env
+.env.local
+*.env.*
+
+# System / user folders (Windows)
+AppData/
+OneDrive/
+Documents/
+Downloads/
+Music/
+Pictures/
+Videos/
+Saved Games/
+Contacts/
+Searches/
+Tracing/
+Links/
+Favorites/
+NTUSER.DAT*
+ntuser.*
+
+# Git folders from nested repos
+DGC-Site/.git/
+
